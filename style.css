@@ -14,3 +14,8 @@ section{padding:32px 0}h2{font-size:1.7rem}.price{font-size:2rem;font-weight:800
 table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd;padding:6px;text-align:left}
 h1 em,.accent{color:#d5f938}.badge{background:#d5f938;color:#07090b !important}.badge:hover,.badge:focus-visible{filter:brightness(1.08);outline:2px solid #4dc8fc;outline-offset:3px}.logo-h{display:block;width:150px;height:46px;background:var(--word) left center/contain no-repeat}.logo-hero{width:180px;height:192px;margin:0 auto 20px;background:var(--mark) center/contain no-repeat}.ring{border-top:3px solid #4dc8fc}
 footer{border-top:1px solid #23282f;padding:24px 0;color:#9aa4ae;font-size:.9rem;text-align:center}
+/* Launch reel: a native portrait player, no autoplay or third-party embed. */
+.launch-reel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);align-items:center;gap:clamp(24px,5vw,64px);padding:32px; margin:16px 0 24px;background:#111418;border:1px solid #23282f;border-radius:18px}
+.reel-copy h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 16px}.reel-copy p{color:#cfd6dd}.reel-copy .reel-eyebrow{color:#d5f938;font-size:.78rem;font-weight:800;letter-spacing:.12em;margin:0 0 12px}.reel-copy .reel-detail{color:#9aa4ae;font-size:.9rem;margin:0 0 20px}
+.reel-frame{width:100%;max-width:280px;justify-self:center;border-radius:14px;overflow:hidden;background:#07090b;border:1px solid #23282f}.reel-frame video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#07090b}
+@media(max-width:600px){.launch-reel{grid-template-columns:1fr;gap:24px;padding:24px 18px;text-align:center}.reel-frame{max-width:280px}.reel-copy .badge{max-width:100%;padding:12px 16px}}
